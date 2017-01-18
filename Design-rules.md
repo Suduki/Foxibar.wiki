@@ -6,7 +6,9 @@ Parameters to functions - pNameOfParameter
 
 Local variable - nameOfLocalVariable
 
-Static variable - sNameOfStaticVariable
+Static medlem - sNameOfStatic
+
+Medlem - mNameOfMedlem
 
 final - NAME_OF_SHIT
 
