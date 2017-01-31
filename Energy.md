@@ -5,8 +5,7 @@ grass growth    // How much grass grows per time step. (On one node)
 grass digestion // Energy yield from one harvest (For example; eat 0.4 grass, gain 40 energy)  
 grass harvest   // How much grass the grassler can harvest on one action.  
 movement cost   // How much one move + action costs.  
-speed           // Since animals don't move every world time step, the grass will grow more often than the animals will  
-                // move, meaning a world can sustain more slow animals than speedy animals.  
+speed           // Since animals don't move every world time step, the grass will grow more often than the animals will move, meaning a world can sustain more slow animals than speedy animals.  
   
 Proposed solution:  
 New constant: Sustainability = 10000 // Means the system can sustain 10000 grasslers  
