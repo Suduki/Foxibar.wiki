@@ -1,1 +1,1 @@
-image::https://github.com/Suduki/Foxibar/blob/master/pics/FoxibarRabbitFinal.png[asd]
+image::https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarRabbitFinal.png[asd]
