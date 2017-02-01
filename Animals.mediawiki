@@ -1,8 +1,7 @@
 = Animal =
 [[https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarLogoFinal.png]]  
  
-Animals eat and mate. 
-Animals that generate lots of babies are better than animals that simply die.
+Animals eat and mate and die. 
 
 = Grassler =
 [[https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarRabbitFinal.png]]  
