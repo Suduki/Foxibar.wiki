@@ -1,2 +1,2 @@
 
-image::https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarRabbitFinal.png[]
+image::https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarLogoFinal.png[zzz]
