@@ -1,1 +1,4 @@
 image::https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarRabbitFinal.png[asd]
+
+The grassler is an animal with maximized herbivourouseatity, a plant eater.
+The grassler loves fruits and is afraid of bloodlers.
