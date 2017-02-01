@@ -1,1 +1,1 @@
-![](https://github.com/Suduki/Foxibar/blob/master/pics/removeAllWaterButtonTexture.png)
+image::https://github.com/Suduki/Foxibar/blob/master/pics/FoxibarRabbitFinal.png[asd]
