@@ -8,7 +8,7 @@ grass harvest   // How much grass the grassler can harvest on one action.
 movement cost   // How much one move + action costs.  
 speed           // Since animals don't move every world time step, the grass will grow more often than the animals will move, meaning a world can sustain more slow animals than speedy animals.  
   
-Proposed solution:  
+= Proposed solution: =
 New constant: Sustainability = 10000 // Means the system can sustain 10000 grasslers  
 One movement cost is defined as 1.  
 Grass harvest = 1. // This means the grassler eats everything on the node at once. This should probably be scaled.  
