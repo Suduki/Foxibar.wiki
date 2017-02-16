@@ -10,9 +10,9 @@ Animals that like each other call each other friendlers.
 The grassler is an animal with maximized herbivourouseatity, a plant eater.
 The grassler loves fruits and is afraid of bloodlers.
 
-= Bloodler =
+= Bloodling =
 [[https://github.com/Suduki/Foxibar/blob/addPics/pics/FoxibarFoxFinal.png]]  
  
-The bloodler eats the blood that is generated from a dead body.
-A good bloodler (goodler) hunts and kills animals for good sport and blood.
+The bloodling eats the blood that is generated from a dead body.
+A good bloodling (goodling) hunts and kills animals for good sport and blood.
 
