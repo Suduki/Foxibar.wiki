@@ -2,7 +2,7 @@ Vid musklickning används totalt randomiserade vikter mellan [-1 < W < 1]
 
 
 
-När en individ ärver sina föräldrars Decision-vikter använder jag en speciell påhittad metod.
+När en individ ärver sina föräldrars Decision-vikter använder vi en påhittad metod.
 
 Först väljs en förälder som "avbildas". 50%.
 
