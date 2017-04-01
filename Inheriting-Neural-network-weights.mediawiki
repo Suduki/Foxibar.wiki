@@ -11,8 +11,8 @@ Vi kopierar denne förälders vikter rakt av.
 Sen beräknar vi differensen mellan föräldrarnas vikter.
 
 Alltså för varje vikt:
- randomness = 1 - 2*randomFloat
+ randomness_ij = 1 - 2*randomFloat
  delta_ij = | avbild_ij - otherParent_ij |
- w_ij = avbild_ij + delta_ij*randomness
+ w_ij = avbild_ij + delta_ij*randomness_ij
 
 
